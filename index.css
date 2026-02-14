@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-size: 35px;
+
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+    /*font-family: "Fleur De Leah", cursive;*/
+    font-weight: 400;
+    font-style: normal;
+
+    /*font-family: "Imperial Script", cursive;*/
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    width: 100%;
+    padding: 50px 0;
+    background-color: white;
+}
+
+#header {
+    color: #8c1a45;
+    font-weight: 900;
+    font-size: 90px;
+    text-align: center;
+    width: 60%;
+    overflow-wrap: break-word;
+    text-shadow: 3px 3px 5px pink;
+}
+
+#svg {
+    width: 300px;
+}
+
+.para {
+    color: #8c1a45;
+    font-weight: 700;
+    padding: 50px 20px;
+}
+
+video {
+    border-radius: 20px;
+    width: 400px;
+    /*box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;*/
+    box-shadow: pink 0px 4px 15px;
+}
+
+.image {
+    border-radius: 20px;
+    width: 400px;
+    box-shadow: pink 0px 4px 15px;
+    margin-bottom: 30px;
+}
+
+#wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*gap: 50px;*/
+    align-items: center;
+}
+
+@media (max-width: 400px) {
+    #header {
+        font-size: 60px;
+        width: 95%;
+    }
+
+    video {
+        width: 300px;
+    }
+
+    .image {
+        width: 300px;
+    }
+
+    .para {
+        padding: 30px 20px;
+    }
+}
